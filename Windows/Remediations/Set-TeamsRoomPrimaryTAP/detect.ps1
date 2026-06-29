@@ -1,0 +1,1 @@
+Start-Process -Path "c:\Rigel\OEM\SetPrimaryTap.exe" -PassThru -Wait -NoNewWindow
