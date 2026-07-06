@@ -45,10 +45,10 @@ if id "$ldaUser" &>/dev/null; then
 display dialog "LDA account ($ldaUser) has been elevated to admin for 60 minutes." buttons {"OK"} default button "OK" with title "LDA Elevated"
 EOT
 	# Create a receipt to make macOS think uk.ac.jisc.LDA-Elevator is installed
-	touch /Applications/uk.ac.jisc.LDA-Elevator.app
-	touch /var/db/receipts/uk.ac.jisc.LDA-Elevator.bom
-	touch /var/db/receipts/uk.ac.jisc.LDA-Elevator.plist
-	echo "Created fake receipt for uk.ac.jisc.LDA-Elevator."
+	touch /Applications/com.jisccloud.LDA-Elevator.app
+	touch /var/db/receipts/com.jisccloud.LDA-Elevator.bom
+	touch /var/db/receipts/com.jisccloud.LDA-Elevator.plist
+	echo "Created fake receipt for com.jiscloud.LDA-Elevator."
 
 	# Create a LaunchDaemon to remove admin rights after 60 minutes
 	plist="/Library/LaunchDaemons/com.jisccloud.lda.downgrade.$ldaUser.plist"
