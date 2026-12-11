@@ -1,0 +1,1 @@
+New-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings\" -Name RestartNotificationsAllowed2 -PropertyType DWORD -Value 1 -Force
